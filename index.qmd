@@ -40,10 +40,6 @@ I am a fellow of UZH's Center for Reproducible Science and Research Synthesis (C
 - PhD in Biostatistics, University of Pittsburgh
 - BA in Mathematics, College of Wooster
 
-## Contact
-
-Email: [sarah.haile@uzh.ch](mailto:sarah.haile@uzh.ch)
-
 ::: {.callout-note appearance="minimal"}
 **Pronunciation:** My last name is pronounced *"Hi-lee"*, like *"highly"*. *(Anders gesagt: "Hai" wie "Haifisch", dann "li".)*
 :::
