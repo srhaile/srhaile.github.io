@@ -1,0 +1,55 @@
+/*-- scss:defaults --*/
+
+// Muted teal palette
+$teal-deep: #2c6e73;
+$teal-link: #246065;
+$teal-hover: #19474b;
+$teal-soft: #eef6f6;
+$teal-border: #c5dcde;
+$teal-nav-hl: #d4ecee;
+
+$primary: $teal-deep;
+$link-color: $teal-link;
+$link-hover-color: $teal-hover;
+
+$navbar-bg: $teal-deep;
+$navbar-fg: #ffffff;
+$navbar-hl: $teal-nav-hl;
+
+/*-- scss:rules --*/
+
+.navbar-brand,
+.navbar .nav-link {
+  color: #ffffff;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: $teal-nav-hl;
+}
+
+.quarto-about-trestles .about-link {
+  border-color: $teal-border;
+  color: $teal-link;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.quarto-about-trestles .about-link:hover {
+  background-color: $teal-soft;
+  border-color: $teal-deep;
+  color: $teal-hover;
+}
+
+.callout-note {
+  border-left-color: $teal-deep !important;
+}
+
+#TOC .nav-link.active,
+#TOC .nav-link:hover {
+  color: $teal-link;
+  border-left-color: $teal-deep;
+}
+
+table thead th {
+  border-bottom-color: $teal-border;
+}
