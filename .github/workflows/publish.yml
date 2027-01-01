@@ -21,6 +21,17 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Fetch thesis PDFs if not committed locally
+        run: |
+          mkdir -p files
+          if [ ! -f files/Habilitationsschrift_20250219_nopapers.pdf ]; then
+            curl -fsSL --retry 2 --max-time 60 "http://sarah.haile.name/Habilitationsschrift_20250219_nopapers.pdf" -o files/Habilitationsschrift_20250219_nopapers.pdf || true
+          fi
+          if [ ! -f files/SRHaile_Dissertation_20080806.pdf ]; then
+            curl -fsSL --retry 2 --max-time 60 "http://sarah.haile.name/SRHaile_Dissertation_20080806.pdf" -o files/SRHaile_Dissertation_20080806.pdf || true
+          fi
+          ls -lh files/
+
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 

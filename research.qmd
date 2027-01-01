@@ -4,23 +4,26 @@ title: "Research"
 
 ## Recent Focus
 
-In recent years, my work has focused on applications of statistical methodology in both clinical trials and epidemiology. Much of my recent research has centered on pandemic-related studies—especially SARS-CoV-2 seroprevalence, lifestyle factors, and health-related quality of life in school-aged children (*Ciao Corona*). Prior to that, I designed small randomized trials and Phase II studies with exact single-stage designs (e.g., A'Hern 2001).
+In the last few years, I have focused on applications of statistical methodology in both clinical trials and epidemiology. Most recently, I have been focused on studies related to the pandemic, mostly COVID-19 seroprevalence in school-aged children at [various](https://pubmed.ncbi.nlm.nih.gov/33731327/) [points](https://pubmed.ncbi.nlm.nih.gov/34312201/) in [time](https://pubmed.ncbi.nlm.nih.gov/36787493/), including [lifestyle factors](https://doi.org/10.3389/ijph.2023.1606033) and [health-related](https://doi.org/10.1007/s00431-024-05459-w) [quality of life](https://doi.org/10.3389/ijph.2023.1606033). Prior to that, I designed various small randomized trials, or phase II studies with exact single-stage designs (for example, A'Hern 2001, as in [this trial](https://doi.org/10.1111/bjh.14481), which I designed, but was no longer at the institution when the results were published), though most of these have not yet been published.
 
-Data analysis and methodological work covers a broad range of areas, including:
+Data analysis has covered a wide range of areas, including:
 
-- Statistical methods for estimation of prevalence
-- Multiple imputation and handling missing follow-up time
-- Network meta-analysis
-- Development and validation of clinical prediction models
-- Classification trees, inverse probability weighting, and machine learning
-- Survival analysis and (generalized) mixed models
-- Cross-over trials
-- Analysis and comparison of diagnostic tests
-- Analysis of dose-response data
+- [Statistical methods for estimation of prevalence](https://doi.org/10.3389/ijph.2025.1608343)
+- [Multiple imputation](https://doi.org/10.1016/j.canep.2025.102942)
+- [Network meta-analysis](https://bmcmedresmethodol.biomedcentral.com/articles/10.1186/s12874-017-0433-2)
+- Development and validation of [clinical prediction models](https://bmcmedicine.biomedcentral.com/articles/10.1186/s12916-018-1013-y)
+- [Classification](https://doi.org/10.1136/bmjpo-2024-002885) [trees](https://pubmed.ncbi.nlm.nih.gov/23508511/)
+- [Inverse probability weighting](https://doi.org/10.3389/ijph.2023.1606033)
+- [Machine learning](https://doi.org/10.1016/j.hpb.2024.02.006)
+- [Survival analysis](https://pubmed.ncbi.nlm.nih.gov/25043406/)
+- [(Generalized) mixed models](https://pubmed.ncbi.nlm.nih.gov/25895697/)
+- [Cross-over](https://pubmed.ncbi.nlm.nih.gov/22240497/) trials
+- Analysis and comparison of [diagnostic tests](https://pubmed.ncbi.nlm.nih.gov/21604319/)
+- Analysis of [dose-response data](https://pubmed.ncbi.nlm.nih.gov/26069288/)
 
 ## Habilitation (2025)
 
-In 2025, I was awarded *Venia Legendi* (Habilitation, conferring the title *Privatdozent:in* / PD) by the University of Zurich's Medical Faculty. My Habilitation thesis, *SARS-CoV-2 in children and adolescents*, synthesizes results from the **Ciao Corona** study, a large population-based longitudinal cohort study of children and adolescents in the Canton of Zurich during the COVID-19 pandemic, centered on five core publications:
+In 2025, I was awarded *Venia Legendi* ([Habilitation](https://www.uniterm.uzh.ch/lists.php?termnr=422), which gives the title of [Privatdozent:in](https://www.uniterm.uzh.ch/lists.php?termnr=942) or PD) by the University of Zurich's Medical Faculty. My Habilitation thesis, entitled [*SARS-CoV-2 in children and adolescents*](files/Habilitationsschrift_20250219_nopapers.pdf), describes some of the results of the **Ciao Corona** study, a large population-based cohort study of children and adolescents in the Canton of Zurich during the COVID-19 pandemic. Specifically, the research presented in these five publications is discussed:
 
 1. Ulytė A, Radtke T, Abela IA, **Haile SR**, Berger C, Schanz M, Schwarzmueller M, Trkola A, Fehr J, Puhan MA, Kriemler S. Clustering and longitudinal change in SARS-CoV-2 seroprevalence in school-children: prospective cohort study of 55 schools in the canton of Zurich, Switzerland. *BMJ*, 372:n616, 2021. [doi:10.1136/bmj.n616](https://doi.org/10.1136/bmj.n616)
 2. **Haile SR**, Raineri A, Rueegg S, Radtke T, Ulytė A, Puhan MA, Kriemler S. Heterogeneous evolution of SARS-CoV-2 seroprevalence in school-age children: Results from the school-based cohort study Ciao Corona in November–December 2021 in the canton of Zurich. *Swiss Med Wkly*, 153(1):40035, 2023. [doi:10.57187/smw.2023.40035](https://doi.org/10.57187/smw.2023.40035)
@@ -30,6 +33,6 @@ In 2025, I was awarded *Venia Legendi* (Habilitation, conferring the title *Priv
 
 ## Dissertation (2008)
 
-My PhD dissertation focused on methodology for and applications of survival analysis, specifically inference on **competing risks data** where more than one failure type can occur—for instance, distinguishing local-regional events from all other events in breast cancer clinical trials.
+My [dissertation](files/SRHaile_Dissertation_20080806.pdf) dealt with methodology for and applications of survival analysis. My thesis deals with inference on competing risks data, where there is more than one failure type. Competing risks occur frequently in medical applications. For example, in breast cancer clinical trials, a number of different events may occur, which may be classified into local-regional events and all other events.
 
-My thesis developed parametric methods tailored to competing risks data. Because cause-specific cumulative incidence functions are inherently improper distributions, I developed distributions better suited to competing risks settings, along with a joint modeling approach that enables inference about the relationship between failure times across different event types.
+My work has developed parametric methods for competing risks data. As cause-specific cumulative incidence functions (similar to the cumulative distribution function, though specific to a particular event type) are by their nature improper, I have sought to develop [distributions which are more appropriate for competing risks data](https://doi.org/10.1080/02664763.2015.1134450). Additionally, current methods of inference make specific assumptions about the nature of the relationship between the failure times of each of types of events. I have also developed a joint modeling method which allows investigators to make inference about the relationship between failure times for different event types.
