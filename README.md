@@ -9,7 +9,6 @@ Personal academic landing page for **Sarah R. Haile, PD PhD**, built with [Quart
 - `research.qmd` — Research focus, Habilitation (2025), and PhD dissertation
 - `publications.qmd` — Recent publications and links to ORCID, Google Scholar, and PubMed
 - `projects.qmd` — Links to GitHub Pages sites and repositories (`epi_teaching`, `epi_interactive`, `mscpredmodel`, `honigwort`, `CanastaScorekeeper`)
-- `contact.qmd` — Institutional address and online profiles
 - `styles.css` — Light custom styling
 - `.github/workflows/publish.yml` — Builds and deploys the site on every push to `main`
 
