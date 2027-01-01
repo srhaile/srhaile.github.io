@@ -1,20 +1,21 @@
 /*-- scss:defaults --*/
 
-// Muted teal palette
-$teal-deep: #2c6e73;
-$teal-link: #246065;
-$teal-hover: #19474b;
-$teal-soft: #eef6f6;
-$teal-border: #c5dcde;
-$teal-nav-hl: #d4ecee;
+// Muted slate blue palette
+$blue-deep: #2b5578;
+$blue-link: #234866;
+$blue-hover: #193750;
+$blue-soft: #eef4f8;
+$blue-border: #c3d6e5;
+$blue-nav-hl: #d6e6f2;
 
-$primary: $teal-deep;
-$link-color: $teal-link;
-$link-hover-color: $teal-hover;
+$primary: $blue-deep;
+$link-color: $blue-link;
+$link-hover-color: $blue-hover;
+$code-color: $blue-link;
 
-$navbar-bg: $teal-deep;
+$navbar-bg: $blue-deep;
 $navbar-fg: #ffffff;
-$navbar-hl: $teal-nav-hl;
+$navbar-hl: $blue-nav-hl;
 
 /*-- scss:rules --*/
 
@@ -25,31 +26,31 @@ $navbar-hl: $teal-nav-hl;
 
 .navbar .nav-link:hover,
 .navbar .nav-link.active {
-  color: $teal-nav-hl;
+  color: $blue-nav-hl;
 }
 
 .quarto-about-trestles .about-link {
-  border-color: $teal-border;
-  color: $teal-link;
+  border-color: $blue-border;
+  color: $blue-link;
   transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
 .quarto-about-trestles .about-link:hover {
-  background-color: $teal-soft;
-  border-color: $teal-deep;
-  color: $teal-hover;
+  background-color: $blue-soft;
+  border-color: $blue-deep;
+  color: $blue-hover;
 }
 
 .callout-note {
-  border-left-color: $teal-deep !important;
+  border-left-color: $blue-deep !important;
 }
 
 #TOC .nav-link.active,
 #TOC .nav-link:hover {
-  color: $teal-link;
-  border-left-color: $teal-deep;
+  color: $blue-link;
+  border-left-color: $blue-deep;
 }
 
 table thead th {
-  border-bottom-color: $teal-border;
+  border-bottom-color: $blue-border;
 }
