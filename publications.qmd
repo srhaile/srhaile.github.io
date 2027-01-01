@@ -7,6 +7,23 @@ For a complete and continuously updated list of publications, see my profiles on
 [Google Scholar](https://scholar.google.com/citations?user=UARLzyIAAAAJ&hl=en), or
 [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Haile+SR%5BAuthor%5D).
 
+## Featured Works
+
+::: {.featured-works}
+*Selected highlights featured on [ORCID](https://orcid.org/0000-0002-4704-6570):*
+
+- **Complete cancer prevalence in Switzerland in 2025: a population-based study using registry data.**  
+  Suter F, Richter C, **Haile SR**, Staehelin K, Lorez M. *Swiss Medical Weekly*, 2026. [doi:10.57187/5257](https://doi.org/10.57187/5257)
+- **Approaches to handle missing follow-up time: A comparative analysis of contralateral breast cancer incidence.**  
+  **Haile SR**, Wanner M, Korol D, Rohrmann S. *Cancer Epidemiology*, 99:102942, 2025. [doi:10.1016/j.canep.2025.102942](https://doi.org/10.1016/j.canep.2025.102942)
+- **Work ability trajectories and sick leave in individuals with post COVID-19 condition: 3-year follow-up of a population-based cohort.**  
+  Ballouz T, Kerksieck P, **Haile SR**, Dressel H, Hämmig O, Bauer GF, Fehr JS, Puhan MA, Menges D. *The Lancet Regional Health – Europe*, 61:101536, 2025. [doi:10.1016/j.lanepe.2025.101536](https://doi.org/10.1016/j.lanepe.2025.101536)
+- **Potential for bias in prevalence estimates when not accounting for test sensitivity and specificity: a systematic review of COVID-19 seroprevalence studies.**  
+  **Haile SR**, Kronthaler D. *International Journal of Public Health*, 70:1608343, 2025. [doi:10.3389/ijph.2025.1608343](https://doi.org/10.3389/ijph.2025.1608343)
+- **Evidence-based coaching of core competencies in epidemiology using the framework of randomised controlled trials: the Zurich approach.**  
+  Radtke T, von Wyl V, **Haile SR**, Rohrmann S, Frei A, Puhan MA. *International Journal of Epidemiology*, 53(3):dyae075, 2024. [doi:10.1093/ije/dyae075](https://doi.org/10.1093/ije/dyae075)
+:::
+
 ## Recent Publications (2023–2026)
 
 *Based on [ORCID](https://orcid.org/0000-0002-4704-6570).*
