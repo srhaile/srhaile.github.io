@@ -30,9 +30,9 @@ about:
 
 ## About me
 
-I am a senior biostatistician in the Department of Epidemiology at the **Epidemiology, Biostatistics and Prevention Institute (EBPI)**, University of Zurich, where I collaborate on clinical and epidemiological studies and teach statistics for randomized controlled trials (RCTs). My interests include missing data, prevalence estimation, observational study methods, and reproducible research.
+I am a senior biostatistician in the [Department of Epidemiology](https://www.ebpi.uzh.ch/en/aboutus/departments/epidemiology/division_cde.html) at the [**Epidemiology, Biostatistics and Prevention Institute (EBPI)**](https://www.ebpi.uzh.ch), University of Zurich, where I collaborate on clinical and epidemiological studies and teach statistics for randomized controlled trials (RCTs). My interests include missing data, prevalence estimation, observational study methods, reproducible research, and [open data](https://zenodo.org/records/13860399).
 
-I am a fellow of UZH's Center for Reproducible Science and Research Synthesis (CRS) and a member of the Population Research Center (PRC).
+I am a fellow of UZH's [Center for Reproducible Science and Research Synthesis (CRS)](https://www.crs.uzh.ch/en.html) and a member of the [Population Research Center (PRC)](https://www.prc.uzh.ch/en.html).
 
 ## Qualifications
 
