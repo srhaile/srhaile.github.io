@@ -21,21 +21,6 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Fetch profile photo and CV if not committed locally
-        run: |
-          mkdir -p images files
-          if [ ! -f images/profile.jpg ]; then
-            echo "Fetching profile photo from sarah.haile.name..."
-            curl -fsSL --retry 2 --max-time 30 "http://sarah.haile.name/HaileSarah_2014%20sm.jpg" -o images/profile.jpg \
-              || curl -fsSL --retry 2 --max-time 30 "https://www.ebpi.uzh.ch/contacts/ebpi/shaile/photo/EBPI_Port_haile_sarah_2023_05_09_BP_0765_50kb.jpg.jpg" -o images/profile.jpg
-          fi
-          if [ ! -f files/Haile_Sarah_CV_short.pdf ]; then
-            echo "Fetching CV PDF from sarah.haile.name..."
-            curl -fsSL --retry 2 --max-time 30 "http://sarah.haile.name/Haile_Sarah_CV_short.pdf" -o files/Haile_Sarah_CV_short.pdf \
-              || echo "::warning::Could not fetch Haile_Sarah_CV_short.pdf from sarah.haile.name"
-          fi
-          ls -lh images/ files/
-
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 

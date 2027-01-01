@@ -14,7 +14,7 @@ Personal academic landing page for **Sarah R. Haile, PD PhD**, built with [Quart
 
 ## Profile Photo & CV
 
-During GitHub Actions builds, if `images/profile.jpg` or `files/Haile_Sarah_CV_short.pdf` are not committed in this repository, the workflow automatically fetches them from `sarah.haile.name` so they are served over HTTPS from `srhaile.github.io`. To override either file, simply commit your updated file at `images/profile.jpg` or `files/Haile_Sarah_CV_short.pdf`.
+The profile photo (`images/profile.jpg`) and CV (`files/Haile_Sarah_CV_short.pdf`) are stored directly in this repository. To update either file, replace it and push to `main`.
 
 ## Local Preview
 
