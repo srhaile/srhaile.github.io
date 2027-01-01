@@ -1,0 +1,60 @@
+---
+title: "Sarah R. Haile, PD PhD"
+subtitle: "Senior Biostatistician · EBPI, University of Zurich"
+image: images/profile.jpg
+image-alt: "Portrait of Sarah R. Haile"
+about:
+  template: trestles
+  image-shape: rounded
+  image-width: 15em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:sarah.haile@uzh.ch
+    - icon: github
+      text: GitHub
+      href: https://github.com/srhaile
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0000-0002-4704-6570
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=UARLzyIAAAAJ&hl=en
+    - icon: building
+      text: EBPI / UZH
+      href: https://www.ebpi.uzh.ch/en/research/epi_department/group_healthcare_epidemiology/team/haile_sarah_6.html
+    - icon: file-earmark-pdf
+      text: CV (PDF)
+      href: files/Haile_Sarah_CV_short.pdf
+---
+
+## About me
+
+I am a senior biostatistician working in the Department of Epidemiology at the University of Zurich's **Epidemiology, Biostatistics and Prevention Institute (EBPI)**. I collaborate on a wide range of epidemiological and clinical studies, support other senior researchers and PhD students, and teach several courses on statistics in randomized controlled trials (RCTs).
+
+Over the years, I have gained broad experience in both biostatistics and epidemiology. Specific research interests include:
+
+- Handling of missing data
+- Analysis of prevalence studies
+- Appropriate statistical methods for observational data
+- Reproducible research and open research data
+
+## Background & Qualifications
+
+After completing my PhD, I joined the Division of Biostatistics at the EBPI as a statistical collaborator at the Clinical Trials Center at the University Hospital Zurich (2008–2011) and the Clinical Trials Unit at the Cantonal Hospital St. Gallen (KSSG, 2008–2013). Following a period working directly at KSSG, I have been with the EBPI's Department of Epidemiology since 2015.
+
+While a graduate student at the University of Pittsburgh, I held a graduate research position at the National Surgical Adjuvant Breast and Bowel Project (NSABP, now part of NRG Oncology). I am a fellow of UZH's Center for Reproducible Science and Research Synthesis (CRS) and a member of the Population Research Center (PRC).
+
+- **2025** — Habilitation (*Venia Legendi*, Privatdozent:in / PD) in Epidemiology and Biostatistics, Medical Faculty, University of Zurich
+- **2008** — PhD in Biostatistics, School of Public Health, University of Pittsburgh
+- **2003** — BA in Mathematics, College of Wooster
+
+## Research & Methods
+
+My collaborative research spans a wide range of medical fields, including COVID-19, oncology, cardiology, pediatrics, pulmonology, physical activity, and rheumatology. Statistical methods applied across these projects include Bayesian hierarchical models, inverse probability weighting, classification trees, survival analysis, (generalized) mixed models, comparison of diagnostic tests, and analysis of cross-over trials.
+
+See [Research](research.qmd), [Publications](publications.qmd), [Software & Projects](projects.qmd), or my [CV (PDF)](files/Haile_Sarah_CV_short.pdf) for more details.
+
+::: {.callout-note appearance="minimal"}
+**Pronunciation:** My last name is pronounced *"Hi-lee"*, like *"highly"*. *(Anders gesagt: "Hai" wie "Haifisch", dann "li".)*
+:::

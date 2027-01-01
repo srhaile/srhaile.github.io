@@ -1,0 +1,23 @@
+---
+title: "Contact"
+---
+
+## Institutional Address
+
+**Sarah R. Haile, PD PhD**  
+Department of Epidemiology  
+Epidemiology, Biostatistics and Prevention Institute (EBPI)  
+University of Zurich  
+Hirschengraben 84  
+8001 Zurich, Switzerland
+
+- **Email:** [sarah.haile@uzh.ch](mailto:sarah.haile@uzh.ch)
+- **Phone:** +41 44 634 46 34
+
+## Online Profiles
+
+- **EBPI / UZH:** [Team Profile](https://www.ebpi.uzh.ch/en/research/epi_department/group_healthcare_epidemiology/team/haile_sarah_6.html)
+- **ORCID:** [0000-0002-4704-6570](https://orcid.org/0000-0002-4704-6570)
+- **Google Scholar:** [Sarah R. Haile](https://scholar.google.com/citations?user=UARLzyIAAAAJ&hl=en)
+- **GitHub:** [github.com/srhaile](https://github.com/srhaile)
+- **CV:** [Download CV (PDF)](files/Haile_Sarah_CV_short.pdf)

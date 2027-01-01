@@ -1,0 +1,35 @@
+---
+title: "Research"
+---
+
+## Recent Focus
+
+In recent years, my work has focused on applications of statistical methodology in both clinical trials and epidemiology. Much of my recent research has centered on pandemic-related studies—especially SARS-CoV-2 seroprevalence, lifestyle factors, and health-related quality of life in school-aged children (*Ciao Corona*). Prior to that, I designed small randomized trials and Phase II studies with exact single-stage designs (e.g., A'Hern 2001).
+
+Data analysis and methodological work covers a broad range of areas, including:
+
+- Statistical methods for estimation of prevalence
+- Multiple imputation and handling missing follow-up time
+- Network meta-analysis
+- Development and validation of clinical prediction models
+- Classification trees, inverse probability weighting, and machine learning
+- Survival analysis and (generalized) mixed models
+- Cross-over trials
+- Analysis and comparison of diagnostic tests
+- Analysis of dose-response data
+
+## Habilitation (2025)
+
+In 2025, I was awarded *Venia Legendi* (Habilitation, conferring the title *Privatdozent:in* / PD) by the University of Zurich's Medical Faculty. My Habilitation thesis, *SARS-CoV-2 in children and adolescents*, synthesizes results from the **Ciao Corona** study, a large population-based longitudinal cohort study of children and adolescents in the Canton of Zurich during the COVID-19 pandemic, centered on five core publications:
+
+1. Ulytė A, Radtke T, Abela IA, **Haile SR**, Berger C, Schanz M, Schwarzmueller M, Trkola A, Fehr J, Puhan MA, Kriemler S. Clustering and longitudinal change in SARS-CoV-2 seroprevalence in school-children: prospective cohort study of 55 schools in the canton of Zurich, Switzerland. *BMJ*, 372:n616, 2021. [doi:10.1136/bmj.n616](https://doi.org/10.1136/bmj.n616)
+2. **Haile SR**, Raineri A, Rueegg S, Radtke T, Ulytė A, Puhan MA, Kriemler S. Heterogeneous evolution of SARS-CoV-2 seroprevalence in school-age children: Results from the school-based cohort study Ciao Corona in November–December 2021 in the canton of Zurich. *Swiss Med Wkly*, 153(1):40035, 2023. [doi:10.57187/smw.2023.40035](https://doi.org/10.57187/smw.2023.40035)
+3. Peralta GP, Camerini A-L, **Haile SR**, Kahlert CR, Lorthe E, Marciano L, Nussbaumer A, Radtke T, Ulytė A, Puhan MA, Kriemler S. Lifestyle behaviours of children and adolescents during the first two waves of the COVID-19 pandemic in Switzerland and their relation to well-being: a population-based study. *Int J Public Health*, 67:1604978, 2022. [doi:10.3389/ijph.2022.1604978](https://doi.org/10.3389/ijph.2022.1604978)
+4. **Haile SR**, Gunz S, Peralta GP, Ulytė A, Raineri A, Rueegg S, Yasenok V, Radtke T, Puhan MA, Kriemler S. Health-related quality of life and adherence to lifestyle recommendations in schoolchildren during the COVID-19 pandemic: results from the longitudinal cohort study Ciao Corona. *Int J Public Health*, 68:1606033, 2023. [doi:10.3389/ijph.2023.1606033](https://doi.org/10.3389/ijph.2023.1606033)
+5. **Haile SR**, Peralta GP, Raineri A, Rueegg S, Ulytė A, Puhan MA, Radtke T, Kriemler S. Determinants of health-related quality of life in healthy children and adolescents during the COVID-19 pandemic: results from a prospective longitudinal cohort study. *Eur J Pediatr*, 183:2273–2283, 2024. [doi:10.1007/s00431-024-05459-w](https://doi.org/10.1007/s00431-024-05459-w)
+
+## Dissertation (2008)
+
+My PhD dissertation focused on methodology for and applications of survival analysis, specifically inference on **competing risks data** where more than one failure type can occur—for instance, distinguishing local-regional events from all other events in breast cancer clinical trials.
+
+My thesis developed parametric methods tailored to competing risks data. Because cause-specific cumulative incidence functions are inherently improper distributions, I developed distributions better suited to competing risks settings, along with a joint modeling approach that enables inference about the relationship between failure times across different event types.

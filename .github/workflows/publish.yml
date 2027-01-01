@@ -1,0 +1,65 @@
+name: Build and Deploy Quarto Site
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch profile photo and CV if not committed locally
+        run: |
+          mkdir -p images files
+          if [ ! -f images/profile.jpg ]; then
+            echo "Fetching profile photo from sarah.haile.name..."
+            curl -fsSL --retry 2 --max-time 30 "http://sarah.haile.name/HaileSarah_2014%20sm.jpg" -o images/profile.jpg \
+              || curl -fsSL --retry 2 --max-time 30 "https://www.ebpi.uzh.ch/contacts/ebpi/shaile/photo/EBPI_Port_haile_sarah_2023_05_09_BP_0765_50kb.jpg.jpg" -o images/profile.jpg
+          fi
+          if [ ! -f files/Haile_Sarah_CV_short.pdf ]; then
+            echo "Fetching CV PDF from sarah.haile.name..."
+            curl -fsSL --retry 2 --max-time 30 "http://sarah.haile.name/Haile_Sarah_CV_short.pdf" -o files/Haile_Sarah_CV_short.pdf \
+              || echo "::warning::Could not fetch Haile_Sarah_CV_short.pdf from sarah.haile.name"
+          fi
+          ls -lh images/ files/
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Render Quarto website
+        run: quarto render
+
+      - name: Verify rendered assets
+        run: ls -lh _site/ _site/images/ _site/files/ || true
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,24 @@
+---
+title: "Software & Projects"
+---
+
+A collection of teaching materials, R packages, and web applications hosted on GitHub and GitHub Pages.
+
+## Academic, Teaching & Statistical Software
+
+| Project | Description | Links |
+|---|---|---|
+| **RCT Statistics Tutorials (`epi_teaching`)** | Key statistical methods and practical R tutorials for analyzing randomized controlled trials (RCTs), accompanying UZH courses B102 (MPH), BME361 (MSc Biomedicine), and EPI301 (PhD Epidemiology & Biostatistics). | [View Site](https://srhaile.github.io/epi_teaching/) · [GitHub](https://github.com/srhaile/epi_teaching) |
+| **Interactive RCT Tutorials (`epi_interactive`)** | Interactive tutorials covering statistical methods and R code for randomized controlled trials (work in progress). | [GitHub](https://github.com/srhaile/epi_interactive) |
+| **`mscpredmodel`** | R package for external validation and comparison of clinical prediction models via Multiple Score Comparison (MSC) using a network meta-analytic framework. | [GitHub](https://github.com/srhaile/mscpredmodel) |
+
+## Web Apps & Other Projects
+
+| Project | Description | Links |
+|---|---|---|
+| **HonigWort** | Zero-dependency Progressive Web App (PWA) for learning Goethe A1–A2 German vocabulary with SM-2 spaced repetition, Web Speech API pronunciation, custom CSV import, and offline support. | [Open App](https://srhaile.github.io/honigwort/) · [GitHub](https://github.com/srhaile/honigwort) |
+| **Canasta Scorekeeper Pro** | Customizable classic Canasta scorekeeping web app with house-rule presets, detailed meld and Canasta tracking, and multi-game session management. | [Open App](https://srhaile.github.io/CanastaScorekeeper/) · [GitHub](https://github.com/srhaile/CanastaScorekeeper) |
+
+---
+
+Browse all public repositories at [github.com/srhaile](https://github.com/srhaile).

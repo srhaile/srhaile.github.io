@@ -1,0 +1,39 @@
+project:
+  type: website
+  resources:
+    - "files/*"
+    - "images/*"
+
+website:
+  title: "Sarah R. Haile"
+  description: "Sarah R. Haile, PD PhD — Senior Biostatistician at the Epidemiology, Biostatistics and Prevention Institute (EBPI), University of Zurich."
+  site-url: https://srhaile.github.io
+  repo-url: https://github.com/srhaile/srhaile.github.io
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: projects.qmd
+        text: Software & Projects
+      - href: contact.qmd
+        text: Contact
+    right:
+      - icon: github
+        href: https://github.com/srhaile
+        aria-label: GitHub
+      - text: "ORCID"
+        href: https://orcid.org/0000-0002-4704-6570
+  page-footer:
+    left: "© Sarah R. Haile"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    link-external-newwindow: true

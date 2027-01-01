@@ -1,0 +1,23 @@
+/* Subtle polish on top of Quarto's cosmo theme */
+
+.quarto-about-trestles .about-entity .about-image {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.quarto-about-trestles .about-link {
+  border-radius: 6px;
+}
+
+main table {
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+main table td:last-child {
+  white-space: nowrap;
+}
+
+ol li {
+  margin-bottom: 0.6rem;
+  line-height: 1.55;
+}
